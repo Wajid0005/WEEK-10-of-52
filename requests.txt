@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+python
+matplotlib
+pandas
+numpy
+yfinance

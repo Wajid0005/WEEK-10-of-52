@@ -2,7 +2,7 @@ streamlit
 pandas
 plotly
 python
-matplotlib
+matplotlib.pyplot
 pandas
 numpy
 yfinance
